@@ -1,0 +1,1 @@
+{"id": "./", "name": "樂樂智慧管家 V2.3.1", "short_name": "樂樂 V2.3.1", "lang": "zh-Hant", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#102327", "theme_color": "#102c30", "icons": [{"src": "icon192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon512.png", "sizes": "512x512", "type": "image/png"}]}
